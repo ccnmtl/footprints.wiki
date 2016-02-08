@@ -9,3 +9,4 @@ Every literary work represents a moment in time and space where an idea was conc
 
 ### Technology
 [[RESTful API]]
+[[Batch Import Format]]
