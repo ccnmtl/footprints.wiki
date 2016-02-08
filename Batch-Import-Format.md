@@ -6,7 +6,7 @@
 * **BHB number**
  * Unique identifier for the Imprint.
  * Validation: numeric
-* Imprint Title
+* **Imprint Title**
  * Validation: text
 * Literary Work Title
  * Standardized English title, ideally from Library of Congress
@@ -27,9 +27,9 @@
  * Validation: Latitude / Longitude
 * Publication Date
  * Validation: date
-* Evidence Type
+* **Evidence Type**
  * Validation: evidence type 
-* Evidence Location
+* **Evidence Location**
  * Validation: latitude / longitude
 * Call Number
  * Unique book copy identifier
@@ -59,6 +59,35 @@ Text
 
 Date 
 
-Name
- * Match on VIAF id if exists
+## Name
+ * Valid text string
+ * Match on VIAF id, if exists
  * Match on name, birth date, death date
+
+## Evidence Type (Medium)
+* Approbation in imprint
+* Booklist/estate inventory
+* Bookseller/auction catalog  (pre-1850)
+* Bookseller/auction catalog (1850-present)
+* Bookseller marking in extant copy
+* Censor signature in extant copy
+* Dedication in imprint
+* Library catalog/union catalog
+* Owner signature/bookplate in extant copy
+* Reference in another text
+* Subscription list in imprint
+
+## Roles
+* Anthologizer
+* Bookdealer
+* Estate Agent
+* Expurgator
+* Giver
+* Librarian
+* Owner 
+* Seller
+* Subscriber
+* Viewer
+
+
+
