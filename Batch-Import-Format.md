@@ -1,0 +1,64 @@
+# Fields
+**bold** fields are required
+
+* Catalog Link
+ * Validation: url
+* **BHB number**
+ * Unique identifier for the Imprint.
+ * Validation: numeric
+* Imprint Title
+ * Validation: text
+* Literary Work Title
+ * Standardized English title, ideally from Library of Congress
+ * Validation: text
+* Literary Work Author
+ * Validation: name
+* Literary Work Author VIAF ID
+ * Validation: numeric
+* Literary Work Author Birth Date
+ * Validation: date
+* Literary Work Author Death Date
+ * Validation: date
+* Publisher
+ * Validation: name
+* Publisher VIAF ID
+ * Validation: numeric
+* Publication Location
+ * Validation: Latitude / Longitude
+* Publication Date
+ * Validation: date
+* Evidence Type
+ * Validation: evidence type 
+* Evidence Location
+ * Validation: latitude / longitude
+* Call Number
+ * Unique book copy identifier
+ * Validation: text
+* Footprint Actor (Former Owner/Seller/Other)
+ * Validation: name
+* Footprint Actor VIAF ID
+ * Validation: numeric
+* Footprint Actor Role
+ * Validation: role
+* Footprint Actor Begin Date
+ * Validation: date
+* Footprint Actor End Date
+ * Validation: date
+* Footprint Notes
+ * Validation: text
+* Footprint Location
+ * Validation: latitude/longitude
+* Footprint Date
+ * Validation: date
+
+# Validators
+
+Url
+
+Text
+
+Date 
+
+Name
+ * Match on VIAF id if exists
+ * Match on name, birth date, death date
