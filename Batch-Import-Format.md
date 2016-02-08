@@ -53,18 +53,19 @@
 
 # Validators
 
-Url
+### Url
+* Value must be a valid web url, e.g. http://www.google.com or https://footprints.ccnmtl.columbia.edu
 
-Text
+### Text
 
-Date 
+### Date 
 
-## Name
- * Valid text string
- * Match on VIAF id, if exists
- * Match on name, birth date, death date
+### Name
+* Valid text string
+* Match on VIAF id, if exists
+* Match on name, birth date, death date
 
-## Evidence Type (Medium)
+### Evidence Type (Medium)
 * Approbation in imprint
 * Booklist/estate inventory
 * Bookseller/auction catalog  (pre-1850)
@@ -77,7 +78,7 @@ Date
 * Reference in another text
 * Subscription list in imprint
 
-## Roles
+### Roles
 * Anthologizer
 * Bookdealer
 * Estate Agent
