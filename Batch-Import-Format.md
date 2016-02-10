@@ -66,6 +66,7 @@
 * Match on name, birth date, death date
 
 ### Evidence Type (Medium)
+_text must match exactly._
 * Approbation in imprint
 * Booklist/estate inventory
 * Bookseller/auction catalog  (pre-1850)
@@ -79,6 +80,7 @@
 * Subscription list in imprint
 
 ### Roles
+_text must match exactly._
 * Anthologizer
 * Bookdealer
 * Estate Agent
