@@ -58,6 +58,9 @@
 
 ### Text
 
+### Numeric
+* Value must be a string of numbers, 0-9.
+
 ### Date 
 
 ### Name
