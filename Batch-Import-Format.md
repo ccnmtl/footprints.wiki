@@ -62,6 +62,24 @@
 * Value must be a string of numbers, 0-9.
 
 ### Date 
+The [python-edtf library](https://github.com/ixc/python-edtf) supports a set of natural language date formats. Here are example of valid dates and date ranges that can be specified in the data to import. Additional date formats may/can be supported.
+
+#### Basics
+* 1800s - century
+* 1860s - decade
+* 1860 - year
+* January 2008 - month & year
+* January 12, 1940 - month, day, year
+
+#### Uncertain/approximate
+* adding a ? indicates uncertainty
+* adding a ~ or c. prefix indicates approximate
+
+* 1860? 
+* c. 1860
+* 1860~
+* 1860?~
+
 
 ### Name
 * Valid text string
