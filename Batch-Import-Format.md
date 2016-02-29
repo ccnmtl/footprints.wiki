@@ -80,6 +80,11 @@ The [python-edtf library](https://github.com/ixc/python-edtf) supports a set of 
 * 1860~
 * 1860?~
 
+#### Date Ranges
+Any valid date separated by a hyphen. Approximate, uncertain and unknown can be used to denote ambiguity.
+* 1841-1879?~
+* January 12, 1940 - December 1941
+* unknown - 1992
 
 ### Name
 * Valid text string
