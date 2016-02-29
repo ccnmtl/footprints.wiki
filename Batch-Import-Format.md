@@ -65,6 +65,7 @@
 The [python-edtf library](https://github.com/ixc/python-edtf) supports a set of natural language date formats. Here are example of valid dates and date ranges that can be specified in the data to import. Additional date formats may/can be supported.
 
 #### Basics
+* 16th century - century
 * 1800s - century
 * 1860s - decade
 * 1860 - year
@@ -74,9 +75,10 @@ The [python-edtf library](https://github.com/ixc/python-edtf) supports a set of 
 #### Uncertain/approximate
 * adding a ? indicates uncertainty
   * 1860? 
-* prepending a ~ or c. prefix indicates approximate
+* prepending a ~ or c. prefix or approximately indicates approximate
   * c. 1860
   * ~1860
+  * approximately 1860
 * Both modifiers can be used
   * ~1860?
 
