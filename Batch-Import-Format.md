@@ -73,16 +73,16 @@ The [python-edtf library](https://github.com/ixc/python-edtf) supports a set of 
 
 #### Uncertain/approximate
 * adding a ? indicates uncertainty
-* adding a ~ or c. prefix indicates approximate
+* prepending a ~ or c. prefix indicates approximate
 
 * 1860? 
 * c. 1860
-* 1860~
-* 1860?~
+* ~1860
+* ~1860?
 
 #### Date Ranges
 Any valid date separated by a hyphen. Approximate, uncertain and unknown can be used to denote ambiguity.
-* 1841?-1879?~ - interval whose beginning is uncertain but thought to be 1841, and whose end is uncertain and approximate but thought to be 1879
+* 1841? - ~1879? - interval whose beginning is uncertain but thought to be 1841, and whose end is uncertain and approximate but thought to be 1879
 * January 12, 1940 - December 1941
 * unknown - 1992
 
