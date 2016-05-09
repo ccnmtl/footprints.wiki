@@ -27,6 +27,8 @@
  * Validation: Latitude / Longitude
 * Publication Date
  * Validation: date
+* Book Copy Call Number
+ * Validation: text
 * **Evidence Type**
  * Validation: evidence type 
 * **Evidence Location Description**
