@@ -33,7 +33,7 @@
  * Validation: evidence type 
 * **Evidence Location Description**
  * Validate: text
-* Call Number
+* Evidence Call Number
  * Unique book copy identifier
  * Validation: text
 * Footprint Actor (Former Owner/Seller/Other)
