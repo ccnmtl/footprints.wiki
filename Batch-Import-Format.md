@@ -66,13 +66,13 @@
 ### Date 
 The [python-edtf library](https://github.com/ixc/python-edtf) supports a set of natural language date formats. Here are example of valid dates and date ranges that can be specified in the data to import. Additional date formats may/can be supported.
 
-#### Basics
-* 16th century - century
-* 1800s - century
-* 1860s - decade
-* 1860 - year
-* January 2008 - month & year
-* January 12, 1940 - month, day, year
+#### Basic Examples
+* century: 16th century
+* century: 1800s
+* decade: 1860s
+* year: 1860
+* month & year: January 2008
+* month, day, year: January 12, 1940
 
 #### Uncertain/approximate
 * adding a ? indicates uncertainty
@@ -86,8 +86,8 @@ The [python-edtf library](https://github.com/ixc/python-edtf) supports a set of 
 
 #### Date Ranges
 Any valid date separated by a hyphen. NO SPACES. Approximate, uncertain and unknown can be used to denote ambiguity. "before" is used to indicate an unknown start date, "after" is used to indicate an unknown end date
-* 1841? - ~1879? - interval whose beginning is uncertain but thought to be 1841, and whose end is uncertain and approximate but thought to be 1879
-* January 12, 1940 - December 1941
+* 1841?-~1879? - interval whose beginning is uncertain but thought to be 1841, and whose end is uncertain and approximate but thought to be 1879
+* January 12, 1940-December 1941
 * before 1992
 * after 1992
 
