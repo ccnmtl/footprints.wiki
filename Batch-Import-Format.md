@@ -85,7 +85,7 @@ The [python-edtf library](https://github.com/ixc/python-edtf) supports a set of 
   * ~1860?
 
 #### Date Ranges
-Any valid date separated by a hyphen. Approximate, uncertain and unknown can be used to denote ambiguity. "before" is used to indicate an unknown start date, "after" is used to indicate an unknown end date
+Any valid date separated by a hyphen. NO SPACES. Approximate, uncertain and unknown can be used to denote ambiguity. "before" is used to indicate an unknown start date, "after" is used to indicate an unknown end date
 * 1841? - ~1879? - interval whose beginning is uncertain but thought to be 1841, and whose end is uncertain and approximate but thought to be 1879
 * January 12, 1940 - December 1941
 * before 1992
