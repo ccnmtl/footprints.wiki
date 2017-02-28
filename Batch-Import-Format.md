@@ -5,7 +5,7 @@ There are a few options o ensure the data is properly encoded. Using the default
 
 1. Prepare your data in Google Sheets and export to .csv. Google Sheets handles special characters properly. [Detailed Directions](https://support.google.com/drive/answer/2423534?hl=en&co=GENIE.Platform=Desktop) 
  
-2. Prepare your data in Excel, *import* it into Google Sheets, then export to .csv. [Detailed Directions](https://support.google.com/docs/answer/40608?hl=en)  
+2. Prepare your data in Excel, save as .xls, *import* the .xls into Google Sheets, then export to .csv. [Detailed Directions](https://support.google.com/docs/answer/40608?hl=en)  
 
 # Fields
 **bold** fields are required
