@@ -11,56 +11,56 @@ There are a few options o ensure the data is properly encoded. Using the default
 **bold** fields are required
 
 * Catalog Link
- * Validation: url
+  * Validation: url
 * **BHB number**
- * Unique identifier for the Imprint.
- * Validation: numeric
+  * Unique identifier for the Imprint.
+  * Validation: numeric
 * **Imprint Title**
- * Validation: text
+  * Validation: text
 * Literary Work Title
- * Standardized English title, ideally from Library of Congress
- * Validation: text
+  * Standardized English title, ideally from Library of Congress
+  * Validation: text
 * Literary Work Author
- * Validation: name
+  * Validation: name
 * Literary Work Author VIAF ID
- * Validation: numeric
+  * Validation: numeric
 * Literary Work Author Birth Date
- * Validation: date
+  * Validation: date
 * Literary Work Author Death Date
- * Validation: date
+  * Validation: date
 * Publisher
- * Validation: name
+  * Validation: name
 * Publisher VIAF ID
- * Validation: numeric
+  * Validation: numeric
 * Publication Location
- * Validation: Latitude / Longitude
+  * Validation: Latitude / Longitude
 * Publication Date
- * Validation: date
+  * Validation: date
 * Book Copy Call Number
- * Validation: text
+  * Validation: text
 * **Evidence Type**
- * Validation: evidence type 
+  * Validation: evidence type 
 * **Evidence Location Description**
- * Validate: text
+  * Validate: text
 * Evidence Call Number
- * Unique book copy identifier
- * Validation: text
+  * Unique book copy identifier
+  * Validation: text
 * Footprint Actor (Former Owner/Seller/Other)
- * Validation: name
+  * Validation: name
 * Footprint Actor VIAF ID
- * Validation: numeric
+  * Validation: numeric
 * Footprint Actor Role
- * Validation: role
+  * Validation: role
 * Footprint Actor Begin Date
- * Validation: date
+  * Validation: date
 * Footprint Actor End Date
- * Validation: date
+  * Validation: date
 * Footprint Notes
- * Validation: text
+  * Validation: text
 * Footprint Location
- * Validation: latitude/longitude
+  * Validation: latitude/longitude
 * Footprint Date
- * Validation: date
+  * Validation: date
 
 # Validators
 
