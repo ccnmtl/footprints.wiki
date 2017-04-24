@@ -36,7 +36,7 @@ The book copy in individual exemplar of an imprint; can be an extant copy or a p
 ### [Footprint](https://github.com/ccnmtl/footprints/blob/master/footprints/main/models.py#L956)
 Finally, the Footprint contains the details around a moment in time when a BookCopy was handled, often through a sale or other transaction. A Footprint has a one-to-one relationship with a BookCopy.
 
-# Visualizations
+# Visualization
 A quick object model graph showing the high-level relationships.
 
 ![Footprints ORM Graph](https://github.com/ccnmtl/footprints/blob/graphviz/doc/footprints.png)
