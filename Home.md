@@ -8,6 +8,7 @@ Every literary work represents a moment in time and space where an idea was conc
 [Learn more about the Footprints project](http://footprints.ccnmtl.columbia.edu/about/)
 
 ### Technology
+[[Object Model]]  
 [[RESTful API]]  
 [[Batch Import Format]]  
 
