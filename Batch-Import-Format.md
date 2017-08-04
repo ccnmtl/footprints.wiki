@@ -37,13 +37,13 @@ There are a few options o ensure the data is properly encoded. Using the default
 * Publication Date
   * Validation: date
 * Book Copy Call Number
+  * Unique book copy identifier
   * Validation: text
 * **Evidence Type**
   * Validation: evidence type 
 * **Evidence Location Description**
   * Validate: text
-* Evidence Call Number
-  * Unique book copy identifier
+* Evidence Citation
   * Validation: text
 * Footprint Actor (Former Owner/Seller/Other)
   * Validation: name
