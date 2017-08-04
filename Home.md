@@ -8,7 +8,9 @@ Every literary work represents a moment in time and space where an idea was conc
 [Learn more about the Footprints project](http://footprints.ccnmtl.columbia.edu/about/)
 
 ### Contributing
-[Contributing](CONTRIBUTING.md)  
+[Code of Conduct](https://github.com/ccnmtl/footprints/blob/master/CODE_OF_CONDUCT.md)
+[Contributing Guidelines](https://github.com/ccnmtl/footprints/blob/master/CONTRIBUTING.md)  
+
 
 ### Technology
 [[Installation]]  
