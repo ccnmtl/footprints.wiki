@@ -117,8 +117,6 @@ _text must match exactly._
 ## Numeric
 * Value must be a string of numbers, 0-9.
 
-## Text
-
 ## Roles
 _text must match exactly._
 * Anthologizer
