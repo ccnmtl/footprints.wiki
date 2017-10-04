@@ -64,14 +64,6 @@ There are a few options o ensure the data is properly encoded. Using the default
 
 # Validators
 
-### Url
-* Value must be a valid web url, e.g. http://www.google.com or https://footprints.ccnmtl.columbia.edu
-
-### Text
-
-### Numeric
-* Value must be a string of numbers, 0-9.
-
 ### Date 
 The [python-edtf library](https://github.com/ixc/python-edtf) supports a set of natural language date formats. Here are example of valid dates and date ranges that can be specified in the data to import. Additional date formats may/can be supported.
 
@@ -119,6 +111,14 @@ _text must match exactly._
 * Reference in another text
 * Subscription list in imprint
 
+### Latitude/Longitude
+* latitude,longitude string value expressed in decimal format. No special degree character or directional attribute. Example: 51.752021,-1.2577
+
+### Numeric
+* Value must be a string of numbers, 0-9.
+
+### Text
+
 ### Roles
 _text must match exactly._
 * Anthologizer
@@ -131,6 +131,9 @@ _text must match exactly._
 * Seller
 * Subscriber
 * Viewer
+
+### Url
+* Value must be a valid web url, e.g. http://www.google.com or https://footprints.ccnmtl.columbia.edu
 
 
 
