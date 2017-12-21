@@ -61,7 +61,7 @@ There are a few options o ensure the data is properly encoded. Using the default
   * Validation: latitude/longitude
 * Footprint Date
   * Validation: date
-* Narrative
+* Footprint Narrative
   * Validation: text
 
 # Validators
