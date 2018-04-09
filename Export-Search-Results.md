@@ -1,0 +1,59 @@
+The search interface in Footprints provides a method to export search results, by way of an export button. Results are exported as a CSV file.
+
+The exported CSV also includes a header row, with the following column names:
+- Footprint Title
+- Footprint Date
+- Footprint Location
+- Footprint Owners
+- Written Work Title
+- Imprint Display Title
+- Imprint Printers
+- Imprint Publication Date
+- Imprint Creation Date
+- Footprint Percent Complete
+- Literary Work LOC
+- Imprint Actor and Role
+- Imprint BHB Number
+- Imprint OCLC Number
+- Evidence Type
+- Evidence Location
+- Evidence Call Number
+- Evidence Details
+- Footprint Role Anthologizer Actor
+- Footprint Role Anthologizer Actor VIAF Number
+- Footprint Role Bookdealer Actor
+- Footprint Role Bookdealer Actor VIAF Number
+- Footprint Role Estate Agent Actor
+- Footprint Role Estate Agent Actor VIAF Number
+- Footprint Role Expurgator Actor
+- Footprint Role Expurgator Actor VIAF Number
+- Footprint Role Giver Actor
+- Footprint Role Giver Actor VIAF Number
+- Footprint Role Librarian Actor
+- Footprint Role Librarian Actor VIAF Number
+- Footprint Role Owner Actor
+- Footprint Role Owner Actor VIAF Number
+- Footprint Role Seller Actor
+- Footprint Role Seller Actor VIAF Number
+- Footprint Role Subscriber Actor
+- Footprint Role Subscriber Actor VIAF Number
+- Footprint Role Viewer Actor
+- Footprint Role Viewer Actor VIAF Number
+- Imprint Role: Approbator Actor
+- Imprint Role: Approbator Actor VIAF Number
+- Imprint Role: Censor Actor
+- Imprint Role: Censor Actor VIAF Number
+- Imprint Role: Compiler Actor
+- Imprint Role: Compiler Actor VIAF Number
+- Imprint Role: Dedicatee Actor
+- Imprint Role: Dedicatee Actor VIAF Number
+- Imprint Role: Editor Actor
+- Imprint Role: Editor Actor VIAF Number
+- Imprint Role: Patron Actor
+- Imprint Role: Patron Actor VIAF Number
+- Imprint Role: Printer Actor
+- Imprint Role: Printer Actor VIAF Number
+- Imprint Role: Publisher Actor
+- Imprint Role: Publisher Actor VIAF Number
+- Imprint Role: Translator Actor
+- Imprint Role: Translator Actor VIAF Number
