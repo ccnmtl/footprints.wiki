@@ -1,7 +1,7 @@
 # Preparing data for import
 Footprints can ingest data in a .csv format, encoded as UTF-8. The fields are detailed below. (Stay tuned: we are working on a Google Sheets template to help with constructing data sets.)
 
-There are a few options o ensure the data is properly encoded. Using the default Microsoft Excel export to .csv will not work as Excel exports with the ANSI character set.
+There are a few options to ensure the data is properly encoded. Using the default Microsoft Excel export to .csv will not work as Excel exports with the ANSI character set.
 
 1. Prepare your data in Google Sheets and export to .csv. Google Sheets handles special characters properly. [Detailed Directions](https://support.google.com/drive/answer/2423534?hl=en&co=GENIE.Platform=Desktop) 
  
