@@ -2,12 +2,14 @@ REQUIREMENTS
 ------------
 Python 2.7  
 [PostgresSQL with PostGIS geo-aware extensions](https://docs.djangoproject.com/en/1.11/ref/contrib/gis/)   
-SOLR 3+  
+Solr 3+  
 Celery 3  
 
 NOTES
 ------------
-* In development, Footprints can be configured to use an in-memory Celery configuration and a simple search backend. * Footprints uses [SpatiaLite](https://docs.djangoproject.com/en/1.11/ref/contrib/gis/install/spatialite/) to run unit tests.
+* In development, Footprints can be configured to use an in-memory Celery configuration and a simple search backend. 
+* Footprints uses [SpatiaLite](https://docs.djangoproject.com/en/1.11/ref/contrib/gis/install/spatialite/) to run unit tests.
+* See the [[Local Solr Instance]] page for more information on how to develop Footprints locally.
 
 INSTALLATION
 ------------
