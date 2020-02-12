@@ -25,3 +25,5 @@ if 'test' not in sys.argv and 'jenkins' not in sys.argv and 'validate' not in sy
 4. From the Footprints source root, run `./manage.py rebuild_index`. This will add data in your local Footprints database to the index.
 
 5. Verify the whole thing works by running Footprints (`make runserver`) and navigating to the `/search/` endpoint. You should see a list of all indexed items.
+
+6. Use `make docker-solr-stop` to turn off the instance and cleanup.
