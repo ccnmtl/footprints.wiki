@@ -26,4 +26,4 @@ if 'test' not in sys.argv and 'jenkins' not in sys.argv and 'validate' not in sy
 
 5. Verify the whole thing works by running Footprints (`make runserver`) and navigating to the `/search/` endpoint. You should see a list of all indexed items.
 
-6. Use `make docker-solr-stop` to turn off the instance and cleanup.
+6. Use `make docker-solr-clean` to turn off the instance and cleanup. The data store will remain resident in your development directory.
