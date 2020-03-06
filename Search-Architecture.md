@@ -1,1 +1,1 @@
-![Search Architecture Diagram](https://drive.google.com/file/d/1wCjJLk5urLU6l1_L-6fvv5RU3Iu07JVG/view?usp=sharing)
+![Diagram of the Footprints search flow](https://www1.columbia.edu/sec/ccnmtl/remote/static/footprints/Footprints%20Search%20Architecture.png)
