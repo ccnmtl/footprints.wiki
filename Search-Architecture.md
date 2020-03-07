@@ -85,4 +85,4 @@ Once a user completes the initial search, a set of filters is presented to narro
 # Diagram
 The diagram below (with cats!) demonstrates the workflow.
 
-![Diagram of the Footprints search flow](https://www1.columbia.edu/sec/ccnmtl/remote/static/footprints/Footprints%20Search%20Architecture.png)
+![Diagram of the Footprints search flow](https://www1.columbia.edu/sec/ccnmtl/remote/static/footprints/Footprints%20Search%20Architecture.png?1=1)
