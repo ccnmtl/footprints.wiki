@@ -13,15 +13,9 @@ For example, the [Footprint model](https://github.com/ccnmtl/footprints/blob/mas
 
 ## Footprint Instance
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-
-Id|Footprint|Footprint Date|Footprint Location|Owners|Literary Work / Imprint|
---- | --- | --- | --- | --- | --- | ---
-31|Cuzary|1752 - 1784|The Hague, Netherlands|Saruco, Salomon|Kuzari as Cuzary 1663, Amsterdam, Netherlands 01/14/15|
+|Id|Footprint|Footprint Date|Footprint Location|Owners|Literary Work / Imprint|
+|--- | --- | --- | --- | --- | --- | ---
+|31|Cuzary|1752 - 1784|The Hague, Netherlands|Saruco, Salomon|Kuzari as Cuzary 1663, Amsterdam, Netherlands 01/14/15|
 
 ## Footprint Search Document
 
