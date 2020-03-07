@@ -13,18 +13,54 @@ For example, the [Footprint model](https://github.com/ccnmtl/footprints/blob/mas
 
 ## Footprint Instance
 
+Id | Footprint | Footprint Date | Footprint Location | Owners | Imprint | Imprint Date | Imprint Location
+--- | --- | --- | --- | --- | --- | --- | ---
+31|Cuzary|1752 - 1784|The Hague, Netherlands|Saruco, Salomon|Kuzari as Cuzary | 1663 | Amsterdam, Netherlands
 
-| Id        | Footprint           | Footprint Date  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-
-| Id | Footprint | Footprint Date|Footprint Location|Owners|Literary Work / Imprint|
-|--- | --- | --- | --- | --- | --- | --- |
-|31|Cuzary|1752 - 1784|The Hague, Netherlands|Saruco, Salomon|Kuzari as Cuzary 1663, Amsterdam, Netherlands 01/14/15|
 
 ## Footprint Search Document
+```
+{
+        "id":"main.footprint.31",
+...
+        "object_type":"Footprint",
+        "text":"Cuzary\n\nKuzari\nThe Hague Netherlands\nAmsterdam Netherlands\nHistorical Copy\nNone\n\n    Saruco, Salomon (Owner)\n\n\n    Judah, ha-Levi (Author)\n\n    Judah ha-Levi as Judah Halevi (Author)\n\n    Judah ha-Levi as Yehudah ha-levi (Author)\n\nAdam Shear\n",
+        "title":"Cuzary",
+        "sort_by":"cuzary",
+        "work_id":"12",
+        "imprint_id":"26",
+        "book_copy_id":"24",
+        "book_copy_identifier":"12-26-24",
+        "imprint_location":["9"],
+        "imprint_location_exact":["9"],
+        "imprint_location_title":["Amsterdam, Netherlands"],
+        "imprint_location_title_exact":["Amsterdam, Netherlands"],
+        "pub_start_date":"1663-01-01T00:00:00Z",
+        "pub_end_date":"1663-12-31T00:00:00Z",
+        "footprint_location":["14"],
+        "footprint_location_exact":["14"],
+        "footprint_location_title":["The Hague, Netherlands"],
+        "footprint_location_title_exact":["The Hague, Netherlands"],
+        "footprint_start_date":"1752-01-01T00:00:00Z",
+        "footprint_end_date":"1784-12-31T00:00:00Z",
+        "actor":["40",
+          "100",
+          "9407",
+          "10270"],
+        "actor_exact":["40",
+          "100",
+          "9407",
+          "10270"],
+        "actor_title":["Saruco, Salomon (Owner)",
+          "Judah, ha-Levi (Author)",
+          "Judah ha-Levi as Judah Halevi (Author)",
+          "Judah ha-Levi as Yehudah ha-levi (Author)"],
+        "actor_title_exact":["Saruco, Salomon (Owner)",
+          "Judah, ha-Levi (Author)",
+          "Judah ha-Levi as Judah Halevi (Author)",
+          "Judah ha-Levi as Yehudah ha-levi (Author)"],
+...
+}
 
 # UI
 Our [primary search interface](https://github.com/ccnmtl/footprints/blob/master/footprints/templates/search/indexes/main/footprint_text.txt) allows users to search for Footprints starting with a full-text search, footprint date or publication date. Recalling the [Footprint Search Index Template](https://github.com/ccnmtl/footprints/blob/master/footprints/templates/search/indexes/main/footprint_text.txt), you'll see that a keyword search will return Footprint documents whose aggregate data matches within: the title, notes, written work title, associated actor names, etc.
