@@ -69,11 +69,11 @@ Judah ha-Levi as Yehudah ha-levi (Author)\n\nAdam Shear\n",
 # UI
 Our [primary search interface](https://github.com/ccnmtl/footprints/blob/master/footprints/templates/search/indexes/main/footprint_text.txt) allows users to search for Footprints starting with a full-text search, footprint date or imprint date.
 
-Using our example above, you can see that searching for keywords used in the `text` field, such as `Hague` or `Judah` will return the [Cuzari footprint](https://footprints.ctl.columbia.edu/footprint/31/).
+Using our example above, you can see that searching for keywords used in the `text` field, such as "Hague" or "Judah" will return the [Cuzari footprint](https://footprints.ctl.columbia.edu/footprint/31/) among others.
 
 Once a user completes the initial search, a set of filters is presented to narrow the result set. Reviewing the [FootprintSearchIndex class](https://github.com/ccnmtl/footprints/blob/master/footprints/main/search_indexes.py#L271), you'll see that imprint location, footprint location and actors are faceted allowing Solr to aggregate those fields and provide matching counts.
 
-[An example search for `Kuzari`](https://footprints.ctl.columbia.edu/search/?sort_by=ftitle&direction=asc&page=1&q=Kuzari&footprint_start_year=&footprint_range=&footprint_end_year=&pub_start_year=&pub_range=&pub_end_year=) returns 57 footprints. The Imprint Location facet then shows that 25 of the footprints where created in Venice.
+[An example search for `Kuzari`](https://footprints.ctl.columbia.edu/search/?sort_by=ftitle&direction=asc&page=1&q=Kuzari&footprint_start_year=&footprint_range=&footprint_end_year=&pub_start_year=&pub_range=&pub_end_year=) returns 57 footprints. The Imprint Location facet then shows that 25 of the footprints where created in Venice. Checking the Venice, Italy option will narrow the result set to just those 25 matches.
 
 ```
  Venice, Italy (25)
