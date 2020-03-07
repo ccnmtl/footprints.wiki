@@ -1,8 +1,8 @@
 # Infrastructure
-The Footprints online presence is built using Django, the popular, open-source Python web framework, with a Postgres backend data store. We've incorporated a Solr engine to facilitate fast and robust search capabilities, with particular emphasis on full-text search and advanced facet filters. Data is composed using the Haystack library and indexed asynchronously through a queued infrastructure.
+The Footprints online presence is built using Django, the popular, open-source Python web framework, with a Postgres backend data store. We've incorporated a [Solr](https://lucene.apache.org/solr/) engine to facilitate fast and robust search capabilities, with particular emphasis on full-text search and advanced facet filters. Data is composed using the [Haystack](https://haystacksearch.org/) library and indexed asynchronously through a queued infrastructure.
 
 # Workflow
-As editors create, modify and remove data, changes are stored in the primary Postgres database. A Haystack save trigger monitors changes and queues up an update request through RabbitMQ, a high-performance, lightweight message broker. (Queuing the update request removes the index operation from the user-interface thread, protecting the editor from slow operations or possible errors.) RabbitMQ delivers the request to a Celery task worker, which completes the update to the Solr platform.
+As editors create, modify and remove data, changes are stored in the primary Postgres database. A Haystack save trigger queues update requests through [RabbitMQ](https://www.rabbitmq.com/), a high-performance, lightweight message broker. Queuing the update request removes the index operation from the user-interface thread, protecting the editor from slow operations or possible errors. RabbitMQ delivers the request to a [Celery](https://docs.celeryproject.org/) task worker, which completes the update to the Solr platform.
 
 # Data
 Footprints uses the Haystack library to abstract the Footprints Django application away from the details of a particular search engine. Haystack supports pluggable backends, including Solr, ElasticSearch, Whoosh and Xapian, to attain code portability between search engine flavors.
@@ -11,7 +11,14 @@ The Footprint models, including Footprint, BookCopy, Imprint,  WrittenWork, Plac
 
 For example, the [Footprint model](https://github.com/ccnmtl/footprints/blob/master/footprints/main/models.py#L1126) is backed by this [SearchIndex class](https://github.com/ccnmtl/footprints/blob/master/footprints/main/search_indexes.py#L271), and uses this template to compose the aggregate `text` field. [Footprint Search Index Template](https://github.com/ccnmtl/footprints/blob/master/footprints/templates/search/indexes/main/footprint_text.txt).
 
-## Footprint Instance
+To get more granular, here's an example of a [footprint](https://footprints.ctl.columbia.edu/footprint/31/) for the written work [Kuzari](https://footprints.ctl.columbia.edu/writtenwork/12/).
+
+```
+According to a booklist/estate inventory from Ets Haim Library, Amsterdam MS 48 0331, Salomon Saruco owned a copy of the Kuzari (Amsterdam 1663) in The Hague, Netherlands in 1752-1784.
+```
+
+## The Footprint Instance
+Here's some of the data from the Postgres database. 
 
 Id | Footprint | Footprint Date | Footprint Location | Owners | Imprint | Imprint Date | Imprint Location
 --- | --- | --- | --- | --- | --- | --- | ---
@@ -19,6 +26,7 @@ Id | Footprint | Footprint Date | Footprint Location | Owners | Imprint | Imprin
 
 
 ## Footprint Search Document
+And, here's what it looks like in Solr, ready to be searched.
 ```
 {
         "id":"main.footprint.31",
