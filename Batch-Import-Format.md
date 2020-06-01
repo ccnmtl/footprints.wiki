@@ -33,7 +33,7 @@ There are a few options to ensure the data is properly encoded. Using the defaul
 * Publisher VIAF ID
   * Validation: numeric
 * Publication Location
-  * Validation: Latitude / Longitude
+  * Validation: numeric
 * Publication Date
   * Validation: date
 * Book Copy Call Number
@@ -58,7 +58,7 @@ There are a few options to ensure the data is properly encoded. Using the defaul
 * Footprint Notes
   * Validation: text
 * Footprint Location
-  * Validation: latitude/longitude
+  * Validation: N=numeric
 * Footprint Date
   * Validation: date
 * Footprint Narrative
@@ -108,9 +108,6 @@ _text must match exactly._
 * Reference in another text
 * Subscription list in imprint
 
-## Latitude/Longitude
-* latitude,longitude string value expressed in decimal format. No special degree character or directional attribute. Example: 51.752021,-1.2577
-
 ## Name
 * Valid text string
 * Match on VIAF id, if exists
@@ -118,6 +115,11 @@ _text must match exactly._
 
 ## Numeric
 * Value must be a string of numbers, 0-9.
+
+## Numeric, Imprint & Footprint Location
+* We use the [GeoNames geographical database](https://www.geonames.org/) as the canonical source for our locations. The batch format expects a valid geoname id.
+
+
 
 ## Roles
 _text must match exactly._
