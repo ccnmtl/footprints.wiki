@@ -33,7 +33,7 @@ There are a few options to ensure the data is properly encoded. Using the defaul
 * Publisher VIAF ID
   * Validation: numeric
 * Publication Location
-  * Validation: numeric
+  * Validation: numeric, geonameId
 * Publication Date
   * Validation: date
 * Book Copy Call Number
@@ -58,7 +58,7 @@ There are a few options to ensure the data is properly encoded. Using the defaul
 * Footprint Notes
   * Validation: text
 * Footprint Location
-  * Validation: N=numeric
+  * Validation: numeric, geonameId
 * Footprint Date
   * Validation: date
 * Footprint Narrative
