@@ -41,6 +41,8 @@ There are a few options to ensure the data is properly encoded. Using the defaul
   * Validation: text
 * **Evidence Type**
   * Validation: evidence type 
+* Evidence Description
+  * Validation: text
 * **Evidence Location Description**
   * Validate: text
 * Evidence Citation
