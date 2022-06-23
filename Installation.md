@@ -1,6 +1,6 @@
 REQUIREMENTS
 ------------
-Python 3.8 
+Python 3.8
 [PostgresSQL with PostGIS geo-aware extensions](https://docs.djangoproject.com/en/1.11/ref/contrib/gis/)   
 Solr 3+  
 Celery 3  
