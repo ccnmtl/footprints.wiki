@@ -1,6 +1,6 @@
 REQUIREMENTS
 ------------
-Docker must be installed in your development environment.
+Docker must be installed in your development environment and be running
 
 SETUP
 ------------
