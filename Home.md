@@ -15,7 +15,6 @@ Every literary work represents a moment in time and space where an idea was conc
 ### Technology
 [[Installation]]  
 [[Object Model]]  
-[[RESTful API]]  
 [[Batch Import Format]]  
 [[Search Architecture]]
 
