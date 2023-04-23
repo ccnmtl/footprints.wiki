@@ -53,5 +53,7 @@ Error: pg_config executable not found.
     If you prefer to avoid building psycopg2 from source, please install the PyPI
     'psycopg2-binary' package instead.
 ```
+
 Solution: Add the directory containing pg_config to the $PATH. ([reference](https://stackoverflow.com/questions/21079820/how-to-find-pg-config-path))
+
 Thanks to: @aaronhpriven 
