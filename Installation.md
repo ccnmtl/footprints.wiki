@@ -9,7 +9,7 @@ NOTES
 ------------
 * In development, Footprints can be configured to use an in-memory Celery configuration and a simple search backend. 
 * Footprints uses [SpatiaLite](https://docs.djangoproject.com/en/1.11/ref/contrib/gis/install/spatialite/) to run unit tests.
-* See the [[Local Solr Instance]] page for more information on how to develop Footprints locally.
+* See the [[Local Solr Instance]] page for more information on how to develop on Footprints locally with a containerized Solr instance.
 
 INSTALLATION
 ------------
@@ -53,4 +53,5 @@ Error: pg_config executable not found.
     If you prefer to avoid building psycopg2 from source, please install the PyPI
     'psycopg2-binary' package instead.
 ```
-Solution: Add the directory containing pg_config to the $PATH. ([reference](https://stackoverflow.com/questions/21079820/how-to-find-pg-config-path)) 
+Solution: Add the directory containing pg_config to the $PATH. ([reference](https://stackoverflow.com/questions/21079820/how-to-find-pg-config-path))
+Thanks to: @aaronhpriven 
