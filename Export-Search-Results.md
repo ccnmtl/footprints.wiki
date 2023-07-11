@@ -15,6 +15,7 @@ The exported CSV also includes a header row, with the following column names:
 - Imprint Actor and Role
 - Imprint BHB Number
 - Imprint OCLC Number
+- Book Copy Call Number
 - Evidence Type
 - Evidence Location
 - Evidence Call Number
