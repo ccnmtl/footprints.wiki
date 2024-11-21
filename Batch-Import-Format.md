@@ -65,6 +65,8 @@ There are a few options to ensure the data is properly encoded. Using the defaul
   * Validation: date
 * Footprint Narrative
   * Validation: text
+* Imprint Notes
+  * Validation: text
 
 # Validators
 
